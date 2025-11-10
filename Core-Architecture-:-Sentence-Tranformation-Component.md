@@ -5,6 +5,6 @@ This document describes the core three-component architecture of the semantic se
 
 2. **__FLAN-T5-small__** for structured filter extraction from natural language.
 
-3  **FAISS** for efficient vector similarity search.
+3.  **FAISS** for efficient vector similarity search.
 
 For detail information about individual components sections.
