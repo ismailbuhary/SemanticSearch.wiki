@@ -8,7 +8,9 @@ This document describes the Facebook AI Similarity Search(FAISS) component of th
 
 Role in the System : 
   1. Vector Storage : Maintains an optimized index of all 1.3M product embeddings in 384-demntional space.
+
   2. Similarity Search : Performs effient nearest neighbor search using cosine similarity.
+
   3.Top-K Retrival : Returns the K most similar product IDs for subsequent filtering and ranking.
 
 The system uses cosine similarity to match query and product embeddings, enabling semantic understanding beyond keyword matching.
